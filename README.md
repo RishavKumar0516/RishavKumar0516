@@ -36,6 +36,6 @@ I build modern web applications using React, Node.js, Express, PostgreSQL, and D
 - 🤖 AI Applications
 
 ### 📫 Connect with Me
-- LinkedIn: Your LinkedIn URL
+- LinkedIn: https://www.linkedin.com/in/rishav-kumar0516/
 - Portfolio: Your Portfolio URL
-- Email: your@email.com
+- Email: rishavkumar0516@gmail.com
