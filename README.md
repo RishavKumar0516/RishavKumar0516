@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi 👋 I'm Rishav Kumar
 
-<!--
-**RishavKumar0516/RishavKumar0516** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 💻 Full Stack Developer
 
-Here are some ideas to get you started:
+I build modern web applications using React, Node.js, Express, PostgreSQL, and Docker.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Currently Learning
+- System Design
+- GenAI
+- Kubernetes
+- Kafka
+
+### 🛠 Tech Stack
+
+**Frontend**
+- React
+- JavaScript
+- TypeScript
+- Tailwind CSS
+
+**Backend**
+- Node.js
+- Express.js
+- PostgreSQL
+- REST APIs
+
+**Tools**
+- Docker
+- Git
+- GitHub
+- AWS
+
+### 🌟 Featured Projects
+- 🛒 Ecommerce Platform
+- 📊 CRM SaaS
+- 🤖 AI Applications
+
+### 📫 Connect with Me
+- LinkedIn: Your LinkedIn URL
+- Portfolio: Your Portfolio URL
+- Email: your@email.com
